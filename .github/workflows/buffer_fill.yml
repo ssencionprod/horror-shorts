@@ -30,7 +30,7 @@ concurrency:
 jobs:
   fill:
     # Native Studio releases only. Restore legacy generation/delivery by reviewed code change.
-    if: ${{ false }}
+    if: ${{ github.event_name == 'workflow_dispatch' }}
 
     runs-on: ubuntu-latest
     timeout-minutes: 120
